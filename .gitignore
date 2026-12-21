@@ -1,0 +1,51 @@
+# ---------- 编译产物 ----------
+build/
+Debug/
+Release/
+Objects/
+Listings/
+*.o
+*.d
+*.axf
+*.elf
+*.bin
+*.hex
+*.out
+*.map
+*.list
+*.lst
+*.crf
+*.dep
+*.lnp
+*.sct
+*.iex
+*.htm
+*.bak
+*_build_log.htm
+
+# 想分享可烧录固件时，把它上传到 GitHub Releases，不要直接提交进仓库
+
+# ---------- Keil MDK ----------
+*.uvguix.*
+*.uvoptx
+RTE/_*/
+*.uvprojx.bak
+*.uvproj.bak
+JLinkSettings.ini
+EventRecorderStub.scvd
+
+# ---------- STM32CubeIDE / CubeMX ----------
+.settings/
+.mxproject
+*.launch
+*.ioc.bak
+
+# ---------- VS Code / IDE ----------
+.vscode/
+.idea/
+*.code-workspace
+
+# ---------- 系统文件 ----------
+Thumbs.db
+Desktop.ini
+.DS_Store
