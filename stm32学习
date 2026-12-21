@@ -1,1 +1,8 @@
+今天开始记录我的stm32学习过程 今天是2026.12.21
+汇报一下 以前基础 自学黑马程序员基础 适合小白没基础https://www.bilibili.com/video/BV1Xa4y1k7LU?vd_source=cd71dcf5e6e91b5a3655f4a5f3c23dab
+其次是速看51 不太推荐看 直接上32即可 https://www.bilibili.com/video/BV1Mb411e7re?vd_source=cd71dcf5e6e91b5a3655f4a5f3c23dab
+目前在学习铁头山羊的stm32标准库教程 资料铁头山羊
+链接:https://pan.baidu.com/s/1bGFJgoqMKyJ4ENrLreihCg?pwd=3732?
+提取码：3732
+进度是学习到spi 前面是学习了stm32基本信息 io引脚 gpio 串口 软硬i2c 且做了很多实操练习 但是代码编写部分稍显不足
 
